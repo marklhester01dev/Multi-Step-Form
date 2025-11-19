@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Spacings */
+:root {
+  --sp-xs: 0.25em;
+  --sp-s: 0.5em;
+  --sp-m: 1em;
+  --sp-l: 1.5em;
+  --sp-xl: 2em;
+  --sp-xxl: 2.5em;
+}
+
+/* Typography */
+:root {
+  --fnt-title: "Elms Sans", Arial, sans-serif;
+  --fnt-body: "Open Sans", Arial, sans-serif;
+  --ft-title: clamp(1.7em, 2.5vw, 3.3em);
+  --ft-subtitle: clamp(0.9em, 1.2vw, 1.4em);
+  --ft-body: clamp(0.9em, 1vw, 1.2em);
+}
+
+/* Gaps */
+:root {
+  --gp-xs: 0.25em;
+  --gp-s: 0.5em;
+  --gp-m: 1em;
+  --gp-l: 1.5em;
+  --gp-xl: 2em;
+  --gp-xxl: 2.5em;
+}
+
+/* Colors */
+:root {
+  --clr-primary: dodgerblue;
+  --clr-primary-hover: rgb(29, 130, 231);
+  --clr-primary-light: rgba(30, 143, 255, 0.7);
+  --clr-text: #444;
+  --clr-text-light: #666;
+  --clr-border: rgba(0, 0, 0, 0.5);
+  --clr-background: #ffffff;
+  --clr-error: #e74c3c;
+  --clr-success: #27ae60;
+}
+
+/* Border Radius */
+:root {
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-full: 50%;
+}
+
+/* Transitions */
+:root {
+  --transition: all 0.3s ease;
+  --transition-fast: all 0.15s ease;
+}

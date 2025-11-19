@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="form.css" />
+    <link rel="stylesheet" href="general.css" />
+
+    <!-- Font Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Funnel+Display:wght@300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Major+Mono+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Open Sans + Elms Sans -->
+
+    <title>Multi-Step Form</title>
+  </head>
+  <body>
+    <main class="form-container">
+      <!-- Step Indicators -->
+      <div class="steps" data-steps="0">
+        <button class="btn active">
+          <p>1</p>
+        </button>
+        <button class="btn">
+          <p>2</p>
+        </button>
+        <button class="btn">
+          <p>3</p>
+        </button>
+        <button class="btn">
+          <p>4</p>
+        </button>
+      </div>
+
+      <div class="step_text">
+        <p>Step <span id="step_number">1</span> of 4</p>
+      </div>
+
+      <!-- Step 1 -->
+      <div class="form-container">
+        <h1>Tell Us About You</h1>
+        <p>Fill out your basic information to get started.</p>
+
+        <form class="form_step_1">
+          <label for="fullname">
+            <p>Full Name</p>
+            <input
+              type="text"
+              id="fullname"
+              name="Basic_Information"
+              value="fullname"
+              required
+            />
+          </label>
+
+          <label for="age">
+            <p>Age</p>
+            <input
+              type="number"
+              id="age"
+              name="basic_Information"
+              value="age"
+              required
+            />
+          </label>
+
+          <button type="button"><p>Back</p></button>
+          <button type="button"><p>Next</p></button>
+        </form>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="form-container" style="display: none">
+        <h1>Contact Information</h1>
+        <p>How can we reach you?</p>
+
+        <form class="form_step_2">
+          <label for="email">
+            <p>Email</p>
+            <input
+              type="email"
+              id="email"
+              name="contact_information"
+              value="email"
+              required
+            />
+          </label>
+
+          <label for="phonenumber">
+            <p>Phone Number</p>
+            <input
+              type="tel"
+              id="phonenumber"
+              name="contact_information"
+              value="phonenumber"
+              required
+            />
+          </label>
+
+          <button type="button"><p>Back</p></button>
+          <button type="button"><p>Next</p></button>
+        </form>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="form-container" style="display: none">
+        <h1>Your Preferences</h1>
+        <p>Tell us what you prefer.</p>
+
+        <form class="form_step_3">
+          <label for="password">
+            <p>Password</p>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              value="user_password"
+              required
+            />
+          </label>
+
+          <label for="confirm_password">
+            <p>Confirm Password</p>
+            <input
+              type="password"
+              id="confirm_password"
+              name="password"
+              value="confirm_user_password"
+              required
+            />
+          </label>
+
+          <button type="button"><p>Back</p></button>
+          <button type="button"><p>Next</p></button>
+        </form>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="form-container" style="display: none">
+        <h1>Review & Submit</h1>
+        <p>Please check your details before submission.</p>
+
+        <form class="form_step_4">
+          <label for="agreements">
+            <p>Agree to Terms</p>
+            <input
+              type="checkbox"
+              id="agreements"
+              name="policy"
+              value="terms"
+              required
+            />
+          </label>
+
+          <label for="message">
+            <p>Final Notes</p>
+            <input
+              type="text"
+              id="message"
+              name="note"
+              value="user_message"
+              required
+            />
+          </label>
+
+          <button type="button"><p>Back</p></button>
+          <button type="submit"><p>Submit</p></button>
+        </form>
+      </div>
+
+      <div class="form_status">
+        <h2>Success!</h2>
+        <p>Your form has been submitted.</p>
+        <button type="submit"><p>Start Over</p></button>
+      </div>
+    </main>
+
+    <script src="form.js" type="text/javascript"></script>
+  </body>
+</html>
