@@ -18,73 +18,77 @@
     <title>Multi-Step Form</title>
   </head>
   <body>
-    <main class="form-container">
+    <main class="main-container ,main-container--flex">
       <!-- Step Indicators -->
-      <div class="steps" data-steps="0">
-        <button class="btn active">
-          <p>1</p>
-        </button>
-        <button class="btn">
-          <p>2</p>
-        </button>
-        <button class="btn">
-          <p>3</p>
-        </button>
-        <button class="btn">
-          <p>4</p>
-        </button>
-      </div>
+      <div class="steps_wrapper steps_wrapper--flex">
+        <div class="steps">
+          <button class="btn active" data-steps="0">
+            <p>1</p>
+          </button>
+          <button class="btn" data-steps="1">
+            <p>2</p>
+          </button>
+          <button class="btn" data-steps="2">
+            <p>3</p>
+          </button>
+          <button class="btn" data-steps="3">
+            <p>4</p>
+          </button>
+        </div>
 
-      <div class="step_text">
-        <p>Step <span id="step_number">1</span> of 4</p>
+        <div class="step_text">
+          <p>Step <span id="step_number">1</span> of 4</p>
+        </div>
       </div>
 
       <!-- Step 1 -->
-      <div class="form-container">
-        <h1>Tell Us About You</h1>
-        <p>Fill out your basic information to get started.</p>
+      <div class="form-container form-container--flex">
+        <div class="title-container title-container--flex">
+          <h1>Tell Us About You</h1>
+          <p>Fill out your basic information to get started.</p>
+        </div>
 
-        <form class="form_step_1">
+        <form class="form_step_1 form_step--flex">
           <label for="fullname">
             <p>Full Name</p>
             <input
               type="text"
               id="fullname"
               name="Basic_Information"
-              value="fullname"
               required
             />
           </label>
 
           <label for="age">
             <p>Age</p>
-            <input
-              type="number"
-              id="age"
-              name="basic_Information"
-              value="age"
-              required
-            />
+            <input type="number" id="age" name="basic_Information" required />
           </label>
 
-          <button type="button"><p>Back</p></button>
-          <button type="button"><p>Next</p></button>
+          <div class="button_container button_container--flex">
+            <button type="button" class="nav_button disable">
+              <p>Back</p>
+            </button>
+            <button type="button" class="nav_button active">
+              <p>Next</p>
+            </button>
+          </div>
         </form>
       </div>
 
       <!-- Step 2 -->
-      <div class="form-container" style="display: none">
-        <h1>Contact Information</h1>
-        <p>How can we reach you?</p>
+      <div class="form-container form-container--flex" style="display: none">
+        <div class="title-container title-container--flex">
+          <h1>Contact Information</h1>
+          <p>How can we reach you?</p>
+        </div>
 
-        <form class="form_step_2">
+        <form class="form_step_2 form_step--flex">
           <label for="email">
             <p>Email</p>
             <input
               type="email"
               id="email"
               name="contact_information"
-              value="email"
               required
             />
           </label>
@@ -95,31 +99,35 @@
               type="tel"
               id="phonenumber"
               name="contact_information"
-              value="phonenumber"
               required
             />
           </label>
 
-          <button type="button"><p>Back</p></button>
-          <button type="button"><p>Next</p></button>
+          <div class="button_container button_container--flex">
+            <button type="button" class="nav_button">
+              <p>Back</p>
+            </button>
+            <button type="button" class="nav_button">
+              <p>Next</p>
+            </button>
+          </div>
         </form>
       </div>
 
       <!-- Step 3 -->
-      <div class="form-container" style="display: none">
-        <h1>Your Preferences</h1>
-        <p>Tell us what you prefer.</p>
+      <div class="form-container form-container--flex" style="display: none">
+        <div class="title-container title-container--flex">
+          <h1>Create a password</h1>
+          <p>
+            Use at least 8 characters, including uppercase, lowercase, a number,
+            and a special character.
+          </p>
+        </div>
 
-        <form class="form_step_3">
+        <form class="form_step_3 form_step--flex">
           <label for="password">
             <p>Password</p>
-            <input
-              type="password"
-              id="password"
-              name="password"
-              value="user_password"
-              required
-            />
+            <input type="password" id="password" name="password" required />
           </label>
 
           <label for="confirm_password">
@@ -128,53 +136,62 @@
               type="password"
               id="confirm_password"
               name="password"
-              value="confirm_user_password"
               required
             />
           </label>
 
-          <button type="button"><p>Back</p></button>
-          <button type="button"><p>Next</p></button>
+          <div class="button_container button_container--flex">
+            <button type="button" class="nav_button">
+              <p>Back</p>
+            </button>
+            <button type="button" class="nav_button">
+              <p>Next</p>
+            </button>
+          </div>
         </form>
       </div>
 
       <!-- Step 4 -->
-      <div class="form-container" style="display: none">
-        <h1>Review & Submit</h1>
-        <p>Please check your details before submission.</p>
+      <div class="form-container form-container--flex" style="display: none">
+        <div class="title-container title-container--flex">
+          <h1>Review & Submit</h1>
+          <p>Please check your details before submission.</p>
+        </div>
 
-        <form class="form_step_4">
-          <label for="agreements">
-            <p>Agree to Terms</p>
-            <input
-              type="checkbox"
-              id="agreements"
-              name="policy"
-              value="terms"
-              required
-            />
-          </label>
+        <form class="form_step_4 form_step--flex">
+          <div>
+            <p>
+              Please confirm that you have read and agreed to the Terms and
+              Conditions to proceed.
+            </p>
+          </div>
+          <div class="terms">
+            <label for="agreements">
+              <input type="checkbox" id="agreements" name="policy" required />
+              <p>Agree to Terms</p>
+            </label>
+          </div>
 
           <label for="message">
             <p>Final Notes</p>
-            <input
-              type="text"
-              id="message"
-              name="note"
-              value="user_message"
-              required
-            />
+            <input type="text" id="message" name="note" required />
           </label>
 
-          <button type="button"><p>Back</p></button>
-          <button type="submit"><p>Submit</p></button>
+          <div class="button_container button_container--flex">
+            <button type="button" class="nav_button">
+              <p>Back</p>
+            </button>
+            <button type="button" class="nav_button">
+              <p>Next</p>
+            </button>
+          </div>
         </form>
       </div>
 
-      <div class="form_status">
-        <h2>Success!</h2>
+      <div class="form_status form_status--flex">
+        <h1>Success!</h1>
         <p>Your form has been submitted.</p>
-        <button type="submit"><p>Start Over</p></button>
+        <button type="submit" class="nav_button"><p>Start Over</p></button>
       </div>
     </main>
 
