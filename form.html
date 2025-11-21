@@ -18,7 +18,7 @@
     <title>Multi-Step Form</title>
   </head>
   <body>
-    <main class="main-container ,main-container--flex">
+    <main class="main-container main-container--flex">
       <!-- Step Indicators -->
       <div class="steps_wrapper steps_wrapper--flex">
         <div class="steps">
@@ -54,21 +54,24 @@
             <input
               type="text"
               id="fullname"
-              name="Basic_Information"
+              name="basic_Information"
               required
             />
           </label>
+          <span class="error_message" style="color: whitesmoke; display: none;"></span>
 
           <label for="age">
             <p>Age</p>
             <input type="number" id="age" name="basic_Information" required />
           </label>
+          <span class="error_message" style="color: whitesmoke; display: none;"></span>
+
 
           <div class="button_container button_container--flex">
-            <button type="button" class="nav_button disable">
+            <button type="button" class="nav_button_back disable">
               <p>Back</p>
             </button>
-            <button type="button" class="nav_button active">
+            <button type="button" class="nav_button_next active">
               <p>Next</p>
             </button>
           </div>
@@ -92,6 +95,7 @@
               required
             />
           </label>
+           <span class="error_message" style="color: whitesmoke; display: none;"></span>
 
           <label for="phonenumber">
             <p>Phone Number</p>
@@ -102,12 +106,13 @@
               required
             />
           </label>
+           <span class="error_message" style="color: whitesmoke; display: none;"></span>
 
           <div class="button_container button_container--flex">
-            <button type="button" class="nav_button">
+            <button type="button" class="nav_button_back">
               <p>Back</p>
             </button>
-            <button type="button" class="nav_button">
+            <button type="button" class="nav_button_next">
               <p>Next</p>
             </button>
           </div>
@@ -129,6 +134,7 @@
             <p>Password</p>
             <input type="password" id="password" name="password" required />
           </label>
+           <span class="error_message" style="color: whitesmoke; display: none;"></span>
 
           <label for="confirm_password">
             <p>Confirm Password</p>
@@ -139,12 +145,13 @@
               required
             />
           </label>
+           <span class="error_message" style="color: whitesmoke; display: none;"></span>
 
           <div class="button_container button_container--flex">
-            <button type="button" class="nav_button">
+            <button type="button" class="nav_button_back">
               <p>Back</p>
             </button>
-            <button type="button" class="nav_button">
+            <button type="button" class="nav_button_next">
               <p>Next</p>
             </button>
           </div>
@@ -170,28 +177,29 @@
               <input type="checkbox" id="agreements" name="policy" required />
               <p>Agree to Terms</p>
             </label>
+              <span class="error_message" style="color: whitesmoke; display: none;"></span>
           </div>
 
           <label for="message">
-            <p>Final Notes</p>
-            <input type="text" id="message" name="note" required />
+            <p>Final Notes <span class="optional">(optional)</span></p>
+            <input type="text" id="message" name="note"/>
           </label>
 
           <div class="button_container button_container--flex">
-            <button type="button" class="nav_button">
+            <button type="button" class="nav_button_back">
               <p>Back</p>
             </button>
-            <button type="button" class="nav_button">
+            <button type="button" class="nav_button_next">
               <p>Next</p>
             </button>
           </div>
         </form>
       </div>
 
-      <div class="form_status form_status--flex">
+      <div class="form-container form_status form_status--flex">
         <h1>Success!</h1>
         <p>Your form has been submitted.</p>
-        <button type="submit" class="nav_button"><p>Start Over</p></button>
+        <button type="submit" class="start_over_button"><p>Start Over</p></button>
       </div>
     </main>
 

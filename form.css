@@ -133,7 +133,9 @@ label {
   background-color: var(--clr-primary);
 }
 
-.nav_button {
+.nav_button_next,
+.nav_button_back,
+.start_over_button {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -145,7 +147,11 @@ label {
   transition: all 0.15s ease;
 }
 
-.nav_button.disable {
+.start_over_button {
+  margin-top: var(--sp-m);
+}
+
+.nav_button_back.disable {
   display: none;
 }
 
@@ -185,9 +191,14 @@ label {
   font-family: var(--fnt-body);
 }
 
-.nav_button p {
+.nav_button_next p,
+.nav_button_back p {
   font-size: var(--ft-body);
   font-family: var(--fnt-body);
+}
+
+.optional {
+  color: var(--clr-background);
 }
 
 /* Inputs */
@@ -215,12 +226,16 @@ input {
 .btn:hover {
   transform: scale(1.1);
 }
-.nav_button:hover {
+.nav_button_back:hover,
+.nav_button_next:hover,
+.start_over_button:hover {
   box-shadow: 1px 2px 10px var(--clr-primary-light);
   transform: scale(1.1);
 }
 
-.nav_button:active {
+.nav_button_back:active,
+.nav_button_next:active,
+.start_over_button:active {
   transform: scale(1);
 }
 
